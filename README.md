@@ -42,6 +42,7 @@ make restart    # Restart the server
 make logs       # View live logs
 make status     # Check if running
 make version    # Show Minecraft version
+make update     # Update to latest Minecraft version
 make backup     # Backup world data
 ```
 
